@@ -35,3 +35,8 @@
 ---
 
 *Engineering case studies & architecture notes: [yannabadie.github.io](https://yannabadie.github.io/)*
+
+## New: B2B Email Deliverability & AI Search (GEO) Automation Kit (`n8n` · `Make` · `MCP`)
+- **Starter Kit (MIT, ready-to-import JSON workflows & Python CLIs)**: [yannabadie/apify-b2b-deliverability-geo-workflows](https://github.com/yannabadie/apify-b2b-deliverability-geo-workflows)
+- **Bulk Email Verifier, SPF/DMARC & Anti-Spam Gateway Auditor (`$0.70/1k`, Mailinblack/Proofpoint/Mimecast detection)**: [Apify Store](https://apify.com/yannabadie/b2b-email-deliverability-gateway-verifier?fpr=zuvzfw)
+- **AI Search GEO, `llms.txt`, 11-Bot `robots.txt` Matrix & Sitemap SEO Auditor (`$1.20/1k` URLs)**: [Apify Store](https://apify.com/yannabadie/ai-search-geo-llms-txt-sitemap-auditor?fpr=zuvzfw)
